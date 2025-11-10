@@ -1,0 +1,525 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Catálogo de Enfermedades Laborales</title>
+  <meta name="description" content="Catálogo de enfermedades laborales." />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <div class="header-inner">
+        <h1>Catálogo de Enfermedades Laborales</h1>
+      </div>
+    </header>
+
+    <main>
+      <section class="introduction-section">
+        <div class="panel">
+          <h4>-- Introducción</h4>
+          <p class="spaced">
+            Las enfermedades laborales son afecciones que surgen por la exposición prolongada a riesgos en el entorno de trabajo, como sustancias tóxicas, posturas inadecuadas, ruido, estrés o agentes biológicos. Estas enfermedades pueden ser físicas (como lumbalgias o asma ocupacional), dermatológicas o psicológicas (como ansiedad o depresión). Su prevención es clave para proteger la salud del trabajador y mejorar el desempeño organizacional. La legislación laboral exige a las empresas implementar medidas de seguridad, programas de salud ocupacional y vigilancia médica para reducir su incidencia.
+          </p>
+
+          <h4>-- Marco legal en cuanto a las enfermedades laborales</h4>
+          <p class="spaced">
+            En México, las enfermedades laborales están respaldadas por un marco legal que incluye la Constitución, la Ley Federal del Trabajo y diversas Normas Oficiales Mexicanas (NOMs), todas diseñadas para proteger la salud de los trabajadores.
+          </p>
+
+          <p class="spaced"><strong>-- Marco legal que protege al trabajador</strong></p>
+          <p class="spaced"><strong>Artículo 123 de la Constitución Política de los Estados Unidos Mexicanos</strong></p>
+          <p class="spaced">Establece el derecho de los trabajadores a condiciones dignas de trabajo, incluyendo medidas de higiene y seguridad para proteger su salud y vida.</p>
+
+          <p class="spaced"><strong>-- Ley Federal del Trabajo (LFT)</strong></p>
+          <p class="spaced">En su Título Noveno, regula los riesgos de trabajo, incluyendo enfermedades profesionales, incapacidades, indemnizaciones y obligaciones del patrón para prevenirlos.</p>
+
+          <p class="spaced"><strong>-- Reglamento Federal de Seguridad y Salud en el Trabajo (RFSST)</strong></p>
+          <p class="spaced">Detalla las condiciones mínimas de seguridad e higiene que deben cumplir los centros laborales, así como los procedimientos para identificar y controlar riesgos.</p>
+
+          <p class="spaced"><strong>-- Normas Oficiales Mexicanas (NOMs) de la STPS</strong></p>
+          <p class="spaced">Son regulaciones técnicas obligatorias que establecen medidas específicas para prevenir enfermedades laborales. Algunas relevantes incluyen:</p>
+          <ul class="no-bullets spaced-list">
+            <li>NOM-030-STPS-2009: Servicios preventivos de seguridad y salud en el trabajo.</li>
+            <li>NOM-035-STPS-2018: Factores de riesgo psicosocial en el trabajo.</li>
+            <li>NOM-011-STPS-2001: Condiciones de seguridad para trabajos con ruido.</li>
+            <li>NOM-024-STPS-2001: Vibraciones mecánicas.</li>
+            <li>NOM-010-STPS-2014: Agentes químicos contaminantes.</li>
+          </ul>
+
+          <p class="spaced"><strong>-- Ley de Infraestructura de la Calidad (LIC)</strong></p>
+          <p class="spaced">Aunque más enfocada en productos y servicios, esta ley también respalda la aplicación de normas técnicas que pueden incluir requisitos de seguridad laboral en procesos industriales.</p>
+
+          <p class="spaced">Estas normas obligan a los empleadores a identificar riesgos, capacitar al personal, implementar medidas preventivas y brindar atención médica en caso de enfermedad laboral. Además, el Instituto Mexicano del Seguro Social (IMSS) reconoce y cubre enfermedades profesionales registradas oficialmente.</p>
+        </div>
+      </section>
+      <section class="catalog" aria-label="Catálogo de enfermedades">
+        <div class="grid">
+          <article class="card">
+            <img class="card-img" src="assets/Síndrome-del-Túnel-Carpiano.png" alt="Síndrome del Túnel Carpiano">
+            <div class="card-body">
+              <h3>Síndrome del Túnel Carpiano (STC)</h3>
+              <p class="excerpt">Neuropatía por compresión del nervio mediano dentro del túnel carpiano. Afecta la destreza y produce parestesia, entumecimiento y dolor.</p>
+            </div>
+            <div class="card-actions">
+              <button class="btn" data-modal="modal-stc">Ver información completa</button>
+            </div>
+          </article>
+
+          <article class="card">
+            <img class="card-img" src="assets/Fatiga-Visual.png" alt="Fatiga Visual">
+            <div class="card-body">
+              <h3>Fatiga Visual</h3>
+              <p class="excerpt">Conjunto de síntomas oculares y extraoculares por esfuerzo visual prolongado, común en trabajo con pantallas (PVD).</p>
+            </div>
+            <div class="card-actions">
+              <button class="btn" data-modal="modal-fatiga">Ver información completa</button>
+            </div>
+          </article>
+
+          <article class="card">
+            <img class="card-img" src="assets/Trastornos-de-Columna-por-Vibración.png" alt="Trastornos de Columna por Vibración">
+            <div class="card-body">
+              <h3>Trastornos de Columna por Vibración</h3>
+              <p class="excerpt">Alteraciones degenerativas de la columna por exposición a vibración de cuerpo entero; dolor lumbar crónico y lesiones discales.</p>
+            </div>
+            <div class="card-actions">
+              <button class="btn" data-modal="modal-vibracion">Ver información completa</button>
+            </div>
+          </article>
+
+          <article class="card">
+            <img class="card-img" src="assets/Síndrome-del-Dedo-Blanco.png" alt="Síndrome del Dedo Blanco">
+            <div class="card-body">
+              <h3>Síndrome del Dedo Blanco</h3>
+              <p class="excerpt">Enfermedad vascular por vibración mano-brazo; episodios de palidez, cianosis e hiperemia, con dolor y pérdida de sensibilidad.</p>
+            </div>
+            <div class="card-actions">
+              <button class="btn" data-modal="modal-dedo">Ver información completa</button>
+            </div>
+          </article>
+
+          <article class="card">
+            <img class="card-img" src="assets/Neumoconiosis.png" alt="Neumoconiosis">
+            <div class="card-body">
+              <h3>Neumoconiosis</h3>
+              <p class="excerpt">Enfermedad pulmonar intersticial crónica e irreversible por inhalación de polvo mineral (silicosis, asbestosis...)</p>
+            </div>
+            <div class="card-actions">
+              <button class="btn" data-modal="modal-neumo">Ver información completa</button>
+            </div>
+          </article>
+
+          <article class="card">
+            <img class="card-img" src="assets/Estrés-Laboral-Crónico.png" alt="Estrés Laboral Crónico">
+            <div class="card-body">
+              <h3>Estrés Laboral Crónico</h3>
+              <p class="excerpt">Respuesta fisiológica y emocional ante demandas laborales que exceden las capacidades; puede derivar en burnout.</p>
+            </div>
+            <div class="card-actions">
+              <button class="btn" data-modal="modal-estres">Ver información completa</button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="info-sections">
+        <aside class="panel side-panel">
+          <h4>Instituciones a las que acudir</h4>
+
+          <p class="spaced"><strong>Instituto Mexicano del Seguro Social (IMSS)</strong></p>
+          <p class="spaced">Reconoce enfermedades laborales y otorga incapacidades médicas. Proporciona atención médica, medicamentos y rehabilitación. Expide certificados de incapacidad temporal o permanente. Tramita pensiones por invalidez o riesgos de trabajo.</p>
+
+          <p class="spaced"><strong>Secretaría del Trabajo y Previsión Social (STPS)</strong></p>
+          <p class="spaced">Supervisa el cumplimiento de las Normas Oficiales Mexicanas (NOMs). Realiza inspecciones en centros laborales. Recibe denuncias por condiciones inseguras o insalubres.</p>
+
+          <p class="spaced"><strong>Junta Federal o Local de Conciliación y Arbitraje</strong></p>
+          <p class="spaced">Instancia legal para resolver conflictos laborales. Puede intervenir en casos de despido por enfermedad, falta de pago de incapacidades o negligencia patronal.</p>
+
+          <p class="spaced"><strong>Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado (ISSSTE)</strong></p>
+          <p class="spaced">Aplica a trabajadores del sector público. Ofrece servicios similares al IMSS: atención médica, incapacidades, pensiones.</p>
+
+          <p class="spaced"><strong>Procuraduría Federal de la Defensa del Trabajo (PROFEDET)</strong></p>
+          <p class="spaced">Brinda asesoría legal gratuita a trabajadores. Apoya en demandas por enfermedades laborales, despidos injustificados o falta de prestaciones.</p>
+
+          <p class="spaced"><strong>Comisión Nacional de los Derechos Humanos (CNDH)</strong></p>
+          <p class="spaced">Puede intervenir si se vulneran derechos humanos en el entorno laboral, especialmente en casos de negligencia médica o discriminación por enfermedad.</p>
+        </aside>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>.</p>
+    </footer>
+  </div>
+
+  <div id="modal-root" class="modal-backdrop" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true">
+      <div class="modal-header">
+        <strong id="modal-title">Título</strong>
+        <button class="close-btn" id="modal-close" aria-label="Cerrar">&times;</button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <script>
+    const fichas = {
+      "modal-stc": {
+        title: "Síndrome del Túnel Carpiano (STC)",
+        html: `
+<div class="modal-block">
+  <div class="modal-img">
+    <img src="assets/Síndrome-del-Túnel-Carpiano.png" alt="Síntomas del Túnel Carpiano">
+  </div>
+  <div class="modal-text">
+    <h2>-- Definición y Síntomas</h2>
+    <p class="spaced">
+    El STC es una neuropatía por compresión del nervio mediano dentro del túnel carpiano de la muñeca. Se clasifica como un Trastorno Musculoesquelético (TME) relacionado con el trabajo. Sus síntomas característicos incluyen hormigueo (parestesia) y entumecimiento en el pulgar, índice, medio y la mitad del anular, dolor que puede irradiarse al antebrazo y, en etapas avanzadas, debilidad y atrofia muscular en la base del pulgar.
+    </p>
+  </div>
+</div>
+
+<div class="modal-block">
+  <div class="modal-img">
+    <img src="assets/Síndrome-del-Túnel-Carpiano-2.png" alt="Posturas forzadas">
+  </div>
+  <div class="modal-text">
+    <h3>-- Condiciones Laborales Deficientes que lo Causan</h3>
+    <p class="spaced"><strong>Movimientos Repetitivos:</strong> Ciclos de trabajo rápidos y constantes que implican flexión o extensión de la muñeca.</p>
+    <p class="spaced"><strong>Posturas Forzadas:</strong> Mantenimiento de la muñeca en desviación cubital o radial, o en flexión/extensión extrema (ej. utilizar el ratón con la muñeca doblada).</p>
+    <p class="spaced"><strong>Alta Fuerza de Agarre:</strong> Tareas que requieren aplicar fuerza sostenida con la mano y los dedos.</p>
+    <p class="spaced"><strong>Vibración Localizada:</strong> Uso de herramientas manuales vibratorias.</p>
+  </div>
+</div>
+
+<div class="modal-block">
+  <div class="modal-img">
+    <img src="assets/Síndrome-del-Túnel-Carpiano-3.png" alt="Impacto en calidad de vida">
+  </div>
+  <div class="modal-text">
+    <h3>-- Impacto en la Productividad y Calidad de Vida</h3>
+    <p class="spaced"><strong>Productividad:</strong> Disminuye drásticamente la destreza y la precisión en tareas manuales finas, ralentiza la velocidad de ejecución y aumenta la tasa de errores. Un trabajador afectado puede requerir adaptaciones en el puesto o baja laboral.</p>
+    <p class="spaced"><strong>Calidad de Vida:</strong> El dolor crónico y el entumecimiento interrumpen el sueño y dificultan actividades cotidianas básicas como vestirse o abrocharse, lo que resulta en una dependencia funcional y puede requerir tratamientos invasivos como la cirugía.</p>
+  </div>
+</div>
+
+<div class="modal-block">
+  <div class="modal-img">
+    <img src="assets/Síndrome-del-Túnel-Carpiano-4.png" alt="Soluciones y prevención">
+  </div>
+  <div class="modal-text">
+    <h3>-- Soluciones y Medidas Preventivas</h3>
+    <p class="spaced">La prevención se centra en la Ergonomía de concepción y corrección:</p>
+    <p class="spaced"><strong>Diseño de Puestos y Herramientas:</strong> Rediseñar las herramientas (utillaje) para que requieran un agarre de potencia menor y permitan que la muñeca permanezca en una posición neutra. Implementar teclados y ratones ergonómicos, y apoyos de antebrazo que alivien la presión sobre el nervio mediano.</p>
+    <p class="spaced"><strong>Organización del Trabajo:</strong> Aplicar rotación de tareas para alternar grupos musculares (muñeca-mano con tronco-piernas). Establecer micropausas activas específicas (ejercicios de estiramiento) para interrumpir la repetitividad del ciclo de trabajo.</p>
+    <p class="spaced"><strong>Métodos de Trabajo:</strong> Análisis de los métodos para eliminar movimientos innecesarios o reducir la frecuencia del esfuerzo (ej. automatizar procesos, usar ayudas mecánicas).</p>
+  </div>
+</div>
+        `
+      },
+
+      "modal-fatiga": {
+        title: "Fatiga Visual",
+        html: `
+<div class="modal-block">
+  <div class="modal-img">
+    <img src="assets/Fatiga-Visual.png" alt="Síntomas de fatiga visual">
+  </div>
+  <div class="modal-text">
+    <h2>-- Definición y Síntomas</h2>
+    <p class="spaced">
+    La fatiga visual es un conjunto de síntomas oculares y extraoculares resultado de un esfuerzo visual excesivo o prolongado, comúnmente asociado al uso de Pantallas de Visualización de Datos (PVD). Los síntomas incluyen visión borrosa o doble, dolor de cabeza (cefalea), enrojecimiento, sequedad o picor ocular y sensibilidad a la luz (fotofobia).
+    </p>
+  </div>
+</div>
+
+<div class="modal-block">
+  <div class="modal-img">
+    <img src="assets/Fatiga-Visual-2.png" alt="Condiciones de iluminación deficientes">
+  </div>
+  <div class="modal-text">
+    <h3>-- Condiciones Laborales Deficientes que la Causan</h3>
+    <p class="spaced"><strong>Iluminación Inadecuada:</strong> Nivel de iluminación insuficiente (por debajo de 500 lux para oficinas), excesivo, o con una mala distribución que genera reflejos y deslumbramientos en la PVD.</p>
+    <p class="spaced"><strong>Uso Prolongado de PVD:</strong> Trabajo continuo sin pausas, lo que disminuye la frecuencia del parpadeo y provoca sequedad ocular.</p>
+    <p class="spaced"><strong>Ergonomía Deficiente del Puesto:</strong> Distancia o ángulo incorrecto a la pantalla (ej. la parte superior de la pantalla debe estar a la altura de los ojos o ligeramente por debajo, y a 50-70 cm de distancia).</p>
+    <p class="spaced"><strong>Sequedad Ambiental:</strong> Baja humedad relativa en el ambiente (ej. por aire acondicionado o calefacción intensa).</p>
+  </div>
+</div>
+
+<div class="modal-block">
+  <div class="modal-img">
+    <img src="assets/Fatiga-Visual-3.png" alt="Impacto en la productividad">
+  </div>
+  <div class="modal-text">
+    <h3>-- Impacto en la Productividad y Calidad de Vida</h3>
+    <p class="spaced"><strong>Productividad:</strong> La visión borrosa afecta la precisión y la velocidad de lectura/captura de datos, elevando los errores operativos. Causa desconcentración, lo que reduce la carga mental disponible para la tarea.</p>
+    <p class="spaced"><strong>Calidad de Vida:</strong> Genera malestar constante, dolor de cabeza crónico que persiste fuera del entorno laboral y puede interferir con actividades de ocio y lectura.</p>
+  </div>
+</div>
+
+<div class="modal-block">
+  <div class="modal-img">
+    <img src="assets/Fatiga-Visual-4.png" alt="Soluciones y prevención">
+  </div>
+  <div class="modal-text">
+    <h3>-- Soluciones y Medidas Preventivas</h3>
+    <p class="spaced"><strong>Higiene Industrial (Iluminación):</strong> Implementar un sistema de iluminación uniforme que evite contrastes bruscos. Instalar filtros antirreflejos en las pantallas y reorientar los puestos de trabajo para que las ventanas y fuentes de luz no causen deslumbramiento directo o indirecto.</p>
+    <p class="spaced"><strong>Ergonomía de Puestos:</strong> Ajuste del contraste, brillo y tamaño de fuente de la PVD. Uso de sillas y mesas ajustables para garantizar una postura cómoda a la distancia óptima de la pantalla.</p>
+    <p class="spaced"><strong>Organización del Trabajo:</strong> Establecer la "Regla 20-20-20" (cada 20 minutos, mirar a un objeto a 20 pies -unos 6 metros- durante 20 segundos) como una práctica activa para relajar el enfoque visual. Incluir pausas obligatorias lejos de la PVD.</p>
+  </div>
+</div>
+        `
+      },
+
+      "modal-vibracion": {
+        title: "Trastornos de Columna por Vibración",
+        html: `
+<div class="modal-block">
+  <div class="modal-img">
+    <img src="assets/Trastornos-de-Columna-por-Vibración.png" alt="Síntomas de trastornos de columna">
+  </div>
+  <div class="modal-text">
+    <h2>-- Definición y Síntomas</h2>
+    <p class="spaced">
+    Son alteraciones musculoesqueléticas degenerativas de la columna vertebral, predominantemente en la zona lumbar, causadas por la exposición prolongada a vibraciones de cuerpo entero. Se manifiestan como dolor lumbar crónico, hernias discales, pinzamientos nerviosos y aceleración de la osteoartritis en la columna.
+    </p>
+  </div>
+</div>
+
+<div class="modal-block">
+  <div class="modal-img">
+    <img src="assets/Trastornos-de-Columna-por-Vibración-2.png" alt="Manejo de maquinaria pesada">
+  </div>
+  <div class="modal-text">
+    <h3>-- Condiciones Laborales Deficientes que las Causan</h3>
+    <p class="spaced"><strong>Vibración de Cuerpo Entero (VCE):</strong> Conducción prolongada de vehículos (camiones, autobuses) o manejo de maquinaria pesada (tractores, excavadoras, carretillas elevadoras) sobre terrenos irregulares.</p>
+    <p class="spaced"><strong>Diseño Deficiente de Asientos:</strong> Asientos sin sistemas de amortiguación o con mantenimiento deficiente.</p>
+    <p class="spaced"><strong>Posturas Estáticas Forzadas:</strong> Mantenimiento de la misma postura durante el manejo, lo que potencia la absorción de la vibración.</p>
+  </div>
+</div>
+
+<div class="modal-block">
+  <div class="modal-img">
+    <img src="assets/Trastornos-de-Columna-por-Vibración-3.png" alt="Impacto en calidad de vida">
+  </div>
+  <div class="modal-text">
+    <h3>-- Impacto en la Productividad y Calidad de Vida</h3>
+    <p class="spaced"><strong>Productividad:</strong> Provocan un alto absentismo por episodios de lumbalgia aguda. Reducen la capacidad física para manipular cargas y realizar movimientos, limitando la polivalencia del trabajador.</p>
+    <p class="spaced"><strong>Calidad de Vida:</strong> El dolor crónico limita la movilidad y las actividades de la vida diaria, llevando a una posible discapacidad o jubilación anticipada, con la consecuente pérdida de autonomía.</p>
+  </div>
+</div>
+
+<div class="modal-block">
+  <div class="modal-img">
+    <img src="assets/Trastornos-de-Columna-por-Vibración-4.jpg" alt="Soluciones y asientos ergonómicos">
+  </div>
+  <div class="modal-text">
+    <h3>-- Soluciones y Medidas Preventivas</h3>
+    <p class="spaced"><strong>Diseño de Puestos:</strong> Adquisición de asientos ergonómicos con suspensión activa o pasiva que absorban las vibraciones dentro de las frecuencias peligrosas.</p>
+    <p class="spaced"><strong>Higiene Industrial (Control en la Fuente):</strong> Priorizar el mantenimiento preventivo de la maquinaria y los vehículos para reducir la vibración generada por componentes desgastados (ej. neumáticos, motores, sistemas hidráulicos).</p>
+    <p class="spaced"><strong>Métodos de Trabajo:</strong> Implementar procedimientos de trabajo que mantengan posturas dinámicas y la espalda recta durante la conducción/manejo.</p>
+    <p class="spaced"><strong>Organización del Trabajo:</strong> Establecer límites de tiempo de exposición diaria y rotar a los operadores entre tareas con y sin exposición a VCE. Mejorar las vías de circulación para reducir el impacto del terreno en la transmisión de vibración.</p>
+  </div>
+</div>
+        `
+      },
+
+      "modal-dedo": {
+        title: "Síndrome del Dedo Blanco (Fenómeno de Raynaud por Vibración)",
+        html: `
+<div class="modal-block">
+  <div class="modal-img">
+    <img src="assets/Síndrome-del-Dedo-Blanco.png" alt="Síntomas del dedo blanco">
+  </div>
+  <div class="modal-text">
+    <h2>-- Definición y Síntomas</h2>
+    <p class="spaced">
+    Es una enfermedad vascular (angioneurosis) causada por la exposición a la vibración mano-brazo. Los ataques se caracterizan por una vasoconstricción severa de los vasos sanguíneos de los dedos. Los síntomas ocurren en fases: los dedos se vuelven blancos (isquemia), luego azules (cianosis) y, finalmente, rojos (hiperemia reactiva) con dolor punzante y hormigueo, acompañado de pérdida de sensibilidad y fuerza.
+    </p>
+  </div>
+</div>
+
+<div class="modal-block">
+  <div class="modal-img">
+    <img src="assets/Síndrome-del-Dedo-Blanco-2.png" alt="Uso de herramientas vibratorias">
+  </div>
+  <div class="modal-text">
+    <h3>-- Condiciones Laborales Deficientes que lo Causan</h3>
+    <p class="spaced"><strong>Vibración Mano-Brazo (VMB):</strong> Uso constante y prolongado de herramientas manuales vibratorias (ej. martillos neumáticos, pulidoras, sierras mecánicas, desbrozadoras).</p>
+    <p class="spaced"><strong>Temperaturas Bajas:</strong> El frío potencia el efecto de la vibración al provocar vasoconstricción.</p>
+    <p class="spaced"><strong>Fuerza de Agarre Excesiva:</strong> Sujetar la herramienta con una fuerza innecesariamente alta.</p>
+  </div>
+</div>
+
+<div class="modal-block">
+  <div class="modal-img">
+    <img src="assets/Síndrome-del-Dedo-Blanco-3.png" alt="Impacto en la destreza">
+  </div>
+  <div class="modal-text">
+    <h3>-- Impacto en la Productividad y Calidad de Vida</h3>
+    <p class="spaced"><strong>Productividad:</strong> La pérdida de destreza y sensibilidad en los dedos conduce a una disminución en la calidad del acabado y a un aumento significativo del riesgo de accidentes (ej. soltar la herramienta).</p>
+    <p class="spaced"><strong>Calidad de Vida:</strong> Dolor intenso y pérdida de función manual, alta sensibilidad al frío, lo que limita gravemente actividades recreativas y el trabajo en exteriores.</p>
+  </div>
+</div>
+
+<div class="modal-block">
+  <div class="modal-img">
+    <img src="assets/Síndrome-del-Dedo-Blanco-4.png" alt="Guantes anti-vibración">
+  </div>
+  <div class="modal-text">
+    <h3>-- Soluciones y Medidas Preventivas</h3>
+    <p class="spaced"><strong>Diseño de Herramientas y Ergonomía:</strong> Adquirir herramientas con bajo nivel de vibración certificada (ingeniería de la fuente). Instalar materiales amortiguadores (manguitos antivibratorios) en los mangos.</p>
+    <p class="spaced"><strong>Higiene Industrial:</strong> Uso de guantes anti-vibración adecuados (no todos los guantes sirven, deben tener material viscoelástico y baja rigidez). Controlar el frío ambiental en el puesto de trabajo.</p>
+    <p class="spaced"><strong>Métodos de Trabajo:</strong> Instruir en el mantenimiento de herramientas (las herramientas desafiladas vibran más) y en el uso de la mínima fuerza de agarre necesaria.</p>
+    <p class="spaced"><strong>Organización del Trabajo:</strong> Limitar estrictamente el tiempo de exposición diario a herramientas vibratorias y programar pausas de calentamiento para las manos.</p>
+  </div>
+</div>
+        `
+      },
+
+      "modal-neumo": {
+        title: "Neumoconiosis",
+        html: `
+<div class="modal-block">
+  <div class="modal-img">
+    <img src="assets/Neumoconiosis.png" alt="Síntomas de neumoconiosis">
+  </div>
+  <div class="modal-text">
+    <h2>-- Definición y Síntomas</h2>
+    <p class="spaced">
+    Es una enfermedad pulmonar intersticial, irreversible y crónica, causada por la inhalación y acumulación de polvo mineral en los pulmones, lo que provoca una reacción fibrótica (ej. silicosis por sílice cristalina, asbestosis por amianto). Los síntomas se desarrollan lentamente e incluyen disnea (dificultad para respirar) progresiva, tos crónica, insuficiencia respiratoria y mayor susceptibilidad a infecciones como la tuberculosis.
+    </p>
+  </div>
+</div>
+
+<div class="modal-block">
+  <div class="modal-img">
+    <img src="assets/Neumoconiosis-2.png" alt="Exposición a polvo en minería">
+  </div>
+  <div class="modal-text">
+    <h3>-- Condiciones Laborales Deficientes que la Causan</h3>
+    <p class="spaced"><strong>Polvo Respirable:</strong> Exposición a altas concentraciones de polvos con capacidad fibrógena (ej. en minería, canteras, construcción, manipulación de amianto, fundiciones).</p>
+    <p class="spaced"><strong>Ventilación Deficiente:</strong> Ausencia o mal funcionamiento de sistemas de extracción localizada que no capturan el contaminante en la fuente.</p>
+    <p class="spaced"><strong>Incumplimiento de EPP:</strong> No proporcionar o no vigilar el uso correcto de equipos de protección respiratoria (mascarillas, respiradores) adecuados al agente.</p>
+  </div>
+</div>
+
+<div class="modal-block">
+  <div class="modal-img">
+    <img src="assets/Neumoconiosis-3.png" alt="Impacto en la capacidad pulmonar">
+  </div>
+  <div class="modal-text">
+    <h3>-- Impacto en la Productividad y Calidad de Vida</h3>
+    <p class="spaced"><strong>Productividad:</strong> Baja capacidad física y resistencia al esfuerzo, lo que limita las tareas que requieren actividad física intensa. Alto absentismo y, con el tiempo, jubilación anticipada por incapacidad.</p>
+    <p class="spaced"><strong>Calidad de Vida:</strong> Deterioro severo de la función respiratoria y pulmonar, llevando a la dependencia de oxígeno, confinamiento y muerte prematura.</p>
+  </div>
+</div>
+
+<div class="modal-block">
+  <div class="modal-img">
+    <img src="assets/Neumoconiosis-4.jpg" alt="Sistemas de extracción y ventilación">
+  </div>
+  <div class="modal-text">
+    <h3>-- Soluciones y Medidas Preventivas</h3>
+    <p class="spaced"><strong>Sustitución y Control de Ingeniería:</strong> Reemplazar, siempre que sea posible, el material peligroso (ej. usar abrasivos sin sílice). Instalar sistemas de extracción localizada potentes con campanas diseñadas específicamente para capturar el polvo en la fuente.</p>
+    <p class="spaced"><strong>Métodos de Trabajo (Supresión):</strong> Emplear métodos de trabajo húmedos (ej. pulverización de agua en la perforación o corte) para aglomerar y precipitar el polvo antes de que se disperse.</p>
+    <p class="spaced"><strong>Higiene Industrial:</strong> Realizar mediciones ambientales periódicas para asegurar que la concentración de polvo esté por debajo de los Límites de Exposición Ocupacional (LEO).</p>
+    <p class="spaced"><strong>Protección Personal:</strong> Suministro y entrenamiento riguroso en el uso de respiradores con filtros apropiados para el tamaño de partícula del contaminante.</p>
+  </div>
+</div>
+        `
+      },
+
+      "modal-estres": {
+        title: "Estrés Laboral Crónico",
+        html: `
+<div class="modal-block">
+  <div class="modal-img">
+    <img src="assets/Estrés-Laboral-Crónico.png" alt="Síntomas de estrés laboral">
+  </div>
+  <div class="modal-text">
+    <h2>-- Definición y Síntomas</h2>
+    <p class="spaced">
+    El estrés crónico es la respuesta fisiológica, emocional y conductual de un trabajador ante demandas y presiones laborales que exceden sus conocimientos y capacidades, desafiando su habilidad para hacerles frente. Los síntomas son variados: ansiedad constante, irritabilidad, dificultad para la concentración, problemas de memoria, trastornos del sueño (insomnio), dolores de cabeza recurrentes, problemas gastrointestinales y, en casos extremos, síndrome de burnout o depresión.
+    </p>
+  </div>
+</div>
+
+<div class="modal-block">
+  <div class="modal-img">
+    <img src="assets/Estrés-Laboral-Crónico-2.png" alt="Alta carga de trabajo">
+  </div>
+  <div class="modal-text">
+    <h3>-- Condiciones Laborales Deficientes que lo Causan</h3>
+    <p class="spaced"><strong>Alta Carga Mental y Ritmo:</strong> Exigencias de trabajo cuantitativas (demasiadas tareas, plazos inalcanzables) y cualitativas (tareas complejas, alta responsabilidad).</p>
+    <p class="spaced"><strong>Falta de Control:</strong> Poca autonomía sobre el método o el ritmo de la tarea.</p>
+    <p class="spaced"><strong>Ambigüedad de Rol:</strong> Falta de claridad en las responsabilidades, los objetivos y la estructura de mando.</p>
+    <p class="spaced"><strong>Relaciones Disfuncionales:</strong> Ausencia de apoyo social, conflicto o acoso laboral (mobbing).</p>
+  </div>
+</div>
+
+<div class="modal-block">
+  <div class="modal-img">
+    <img src="assets/Estrés-Laboral-Crónico-3.png" alt="Impacto en la salud mental">
+  </div>
+  <div class="modal-text">
+    <h3>-- Impacto en la Productividad y Calidad de Vida</h3>
+    <p class="spaced"><strong>Productividad:</strong> Reduce drásticamente la calidad y la eficiencia del trabajo por falta de concentración. Es la principal causa de absentismo, presentismo (estar en el puesto sin ser productivo) y alta rotación de personal. Aumenta los accidentes por falta de atención.</p>
+    <p class="spaced"><strong>Calidad de Vida:</strong> Lleva a problemas de salud graves (cardiovasculares, gastrointestinales), deterioro de relaciones personales y familiares, y consumo problemático de alcohol o drogas como forma de afrontamiento.</p>
+  </div>
+</div>
+
+<div class="modal-block">
+  <div class="modal-img">
+    <img src="assets/Estrés-Laboral-Crónico-4.png" alt="Soluciones y organización del trabajo">
+  </div>
+  <div class="modal-text">
+    <h3>-- Soluciones y Medidas Preventivas</h3>
+    <p class="spaced"><strong>Organización del Trabajo (Reducción de la Demanda):</strong> Diseño de flujos de trabajo que aseguren un reparto de la carga mental equitativo y sostenible. Implementar pausas obligatorias y períodos de recuperación mental.</p>
+    <p class="spaced"><strong>Diseño de Puestos (Aumento del Control):</strong> Aumentar la autonomía del trabajador sobre la forma en que ejecuta su tarea, su ritmo y la distribución de sus pausas. Fomentar la participación en la toma de decisiones.</p>
+    <p class="spaced"><strong>Métodos de Trabajo (Claridad):</strong> Elaborar procedimientos e instructivos claros, detallados y accesibles para reducir la ambigüedad de rol y la incertidumbre.</p>
+    <p class="spaced"><strong>Factores Humanos:</strong> Desarrollar programas de apoyo social y capacitación en habilidades de gestión del tiempo y comunicación efectiva para supervisores.</p>
+  </div>
+</div>
+        `
+      }
+    };
+
+    const modalRoot = document.getElementById("modal-root");
+    const modalBody = document.getElementById("modal-body");
+    const modalTitle = document.getElementById("modal-title");
+    const modalClose = document.getElementById("modal-close");
+
+    function openModal(id) {
+      const ficha = fichas[id];
+      if (!ficha) return;
+      modalTitle.textContent = ficha.title;
+      modalBody.innerHTML = ficha.html;
+      modalRoot.classList.add("visible");
+      document.body.classList.add("no-scroll");
+    }
+
+    function closeModal() {
+      modalRoot.classList.remove("visible");
+      document.body.classList.remove("no-scroll");
+      setTimeout(() => { modalBody.innerHTML = ""; }, 220);
+    }
+
+    document.querySelectorAll("[data-modal]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        openModal(btn.getAttribute("data-modal"));
+      });
+    });
+
+    modalClose.addEventListener("click", closeModal);
+    modalRoot.addEventListener("click", e => {
+      if (e.target === modalRoot) closeModal();
+    });
+    document.addEventListener("keydown", e => {
+      if (e.key === "Escape") closeModal();
+    });
+  </script>
+</body>
+</html>
